@@ -1,0 +1,16 @@
+/home/csy20/forge/target/debug/deps/assert_cmd-3a588163ae4e3784.d: /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/lib.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/macros.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/assert.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cargo.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cmd.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/output.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/color.rs /home/csy20/forge/target/debug/build/assert_cmd-620c4f3c533d0fe1/out/current_target.txt
+
+/home/csy20/forge/target/debug/deps/libassert_cmd-3a588163ae4e3784.rlib: /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/lib.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/macros.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/assert.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cargo.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cmd.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/output.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/color.rs /home/csy20/forge/target/debug/build/assert_cmd-620c4f3c533d0fe1/out/current_target.txt
+
+/home/csy20/forge/target/debug/deps/libassert_cmd-3a588163ae4e3784.rmeta: /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/lib.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/macros.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/assert.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cargo.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cmd.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/output.rs /home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/color.rs /home/csy20/forge/target/debug/build/assert_cmd-620c4f3c533d0fe1/out/current_target.txt
+
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/lib.rs:
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/macros.rs:
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/assert.rs:
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cargo.rs:
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/cmd.rs:
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/output.rs:
+/home/csy20/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/assert_cmd-2.2.1/src/color.rs:
+/home/csy20/forge/target/debug/build/assert_cmd-620c4f3c533d0fe1/out/current_target.txt:
+
+# env-dep:OUT_DIR=/home/csy20/forge/target/debug/build/assert_cmd-620c4f3c533d0fe1/out

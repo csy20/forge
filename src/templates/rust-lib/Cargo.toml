@@ -1,0 +1,19 @@
+[package]
+name = "{project-name}"
+version = "0.1.0"
+edition = "2021"
+description = "A Rust library crate"
+authors = ["Developer"]
+license = "MIT"
+
+[dependencies]
+
+[dev-dependencies]
+
+[lib]
+name = "{project-name}"
+path = "src/lib.rs"
+
+[[test]]
+name = "integration"
+path = "tests/integration.rs"
